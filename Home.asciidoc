@@ -1,0 +1,12 @@
+Welcome to the Routine wiki!
+
+This is to help me ask right questions at predefined time of the day. 
+    I am quite hopeful that this will set me on correct path like a travelling checking his compass and bearing of his ship from time to time. 
+
+  I have set the questions of x types 
+    BoD - Questions to be asked shortly after waking up. Begining of Day This is usaually for today 
+    Dev - Deviations from marked values ( Like number of hours of sleep, Breakfast time, Lunch Time etc ) 
+    EoD - Questions to be asked just before End of Day in an office Usaually aroung 5 30 to 7 pm 
+    YN  - Questions of Yes No Kind where you mark whether you did excercise or NOt, Took Medicine or not and so on. 
+
+Except 1st BoD rest are all filled for Yesterday 
